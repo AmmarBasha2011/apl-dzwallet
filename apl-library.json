@@ -1,0 +1,20 @@
+{
+  "name": "dzwallet",
+  "package": "dzwallet",
+  "version": "1.0.0",
+  "title": "مكتبة dzwallet للغة APL",
+  "description": "مكتبة dzwallet للغة APL. كلمات عربية للغة APL تلف حزمة dzwallet.",
+  "entry": "dzwallet_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dzwallet"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dzwallet"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dzwallet"
+}
